@@ -1,0 +1,114 @@
+
+
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* Design Tokens */
+:root {
+  --color-primary: #1e6ba8;
+  --color-primary-dark: #1a5a8f;
+  --color-primary-light: #85b4de;
+  --color-white: #ffffff;
+  --color-gray-50: #fafbfc;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #111827;
+  --color-accent-teal: #14b8a6;
+  --color-accent-amber: #f59e0b;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 32px;
+  --spacing-3xl: 48px;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Typography */
+body {
+  @apply font-sans text-gray-800 leading-relaxed;
+}
+
+h1 {
+  @apply text-4xl font-bold text-gray-900 mb-4;
+}
+
+h2 {
+  @apply text-3xl font-bold text-gray-900 mb-3;
+}
+
+h3 {
+  @apply text-2xl font-semibold text-gray-900 mb-2;
+}
+
+h4 {
+  @apply text-xl font-semibold text-gray-800 mb-2;
+}
+
+p {
+  @apply text-base text-gray-700 mb-4;
+}
+
+a {
+  @apply text-primary-600 hover:text-primary-700 transition-colors;
+}
+
+/* Button Component */
+.btn {
+  @apply inline-flex items-center justify-center px-6 py-3 font-semibold rounded-lg transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+}
+
+.btn-primary {
+  @apply bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500;
+}
+
+.btn-secondary {
+  @apply bg-gray-200 text-gray-900 hover:bg-gray-300 focus:ring-gray-400;
+}
+
+.btn-outline {
+  @apply border-2 border-primary-600 text-primary-600 hover:bg-primary-50 focus:ring-primary-500;
+}
+
+/* Card Component */
+.card {
+  @apply bg-white rounded-lg shadow-md p-6 transition-shadow hover:shadow-lg;
+}
+
+/* Section Spacing */
+.section {
+  @apply py-16 lg:py-20;
+}
+
+.section-container {
+  @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+/* Utility Classes */
+.text-balance {
+  text-wrap: balance;
+}
+
+.underline-primary {
+  @apply relative inline-block;
+}
+
+.underline-primary::after {
+  @apply absolute bottom-0 left-0 w-full h-1 bg-primary-600;
+  content: "";
+  width: 60px;
+}
+
